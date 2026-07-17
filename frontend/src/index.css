@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#f3f4f6;
+}
+
+.container{
+    display:flex;
+    height:100vh;
+}
+
+.left-panel{
+    width:60%;
+    padding:25px;
+    background:white;
+    overflow:auto;
+}
+
+.right-panel{
+    width:40%;
+    border-left:1px solid #ddd;
+    background:#fafafa;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+}
+
+.form-container{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.form-container input,
+.form-container textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    resize:none;
+    background:#f9fafb;
+}
+
+.chat-container{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+}
+
+.chat-box{
+    flex:1;
+    overflow:auto;
+    margin:20px 0;
+}
+
+.chat-input{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.chat-input textarea{
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    resize:none;
+}
+
+.chat-input button{
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.chat-input button:hover{
+    background:#1d4ed8;
+}
+
+.user-message{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+.assistant-message{
+    background:white;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+    border:1px solid #ddd;
+}
